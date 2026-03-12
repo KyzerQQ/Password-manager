@@ -1,0 +1,54 @@
+# =============================================================
+# 🚫 .gitignore — Git'e Gönderilmeyecek Dosyalar
+# =============================================================
+# Bu dosyadaki yollar/desenler Git tarafından takip edilmez.
+# Hassas veriler ve geçici dosyalar buraya eklenir.
+# =============================================================
+
+# -------------------------------------------------------------
+# 🔐 HASSAS VERİLER — KESİNLİKLE COMMIT EDİLMEMELİ
+# -------------------------------------------------------------
+# Şifreleme anahtarı — ele geçirilirse tüm vault çözülebilir
+data/secret.key
+
+# Master şifre hash'i
+data/master_password.txt
+
+# Şifreli vault dosyası — kişisel veri içerir
+data/vault.dat
+
+# Tüm data/ klasörünü yoksay (yukarıdakiler yeterliyse bu satır yeterli)
+# data/
+
+# -------------------------------------------------------------
+# 🐍 PYTHON GEÇİCİ DOSYALARI
+# -------------------------------------------------------------
+# Derlenmiş Python dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Virtual environment klasörleri
+venv/
+.venv/
+env/
+.env/
+
+# -------------------------------------------------------------
+# 💻 İŞLETİM SİSTEMİ DOSYALARI
+# -------------------------------------------------------------
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# -------------------------------------------------------------
+# 🛠️ IDE / EDİTÖR DOSYALARI
+# -------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo

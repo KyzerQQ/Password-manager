@@ -1,0 +1,13 @@
+# =============================================================
+# 📦 requirements.txt — Proje Bağımlılıkları
+# =============================================================
+# Kurulum:
+#   pip install -r requirements.txt
+#
+# Bağımlılık açıklamaları:
+#   cryptography → Fernet simetrik şifreleme (core/crypto.py)
+#   pyperclip    → Sistem panosu erişimi (utils/generator.py)
+# =============================================================
+
+cryptography>=41.0.0
+pyperclip>=1.8.2
